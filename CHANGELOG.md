@@ -4,7 +4,19 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-02)
+## Unreleased (2026-12-13)
+
+<section class="issues">
+
+### Closed Issues
+
+This release closes the following issue:
+
+[#16585](https://github.com/stdlib-js/stdlib/issues/16585)
+
+</section>
+
+<!-- /.issues -->
 
 <section class="commits">
 
@@ -12,6 +24,17 @@
 
 <details>
 
+-   [`24408d9`](https://github.com/stdlib-js/stdlib/commit/24408d9f7495c72bb5c15c21ba52403d6b8176ce) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bernoulli/median` [(#17317)](https://github.com/stdlib-js/stdlib/pull/17317) _(by Razeen Shaheed, Athan Reines)_
+-   [`52358e9`](https://github.com/stdlib-js/stdlib/commit/52358e956a3c30ba30cd1507b38d0a7b4b1b6160) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bernoulli/mode` [(#17318)](https://github.com/stdlib-js/stdlib/pull/17318) _(by Razeen Shaheed, Athan Reines)_
+-   [`bd79680`](https://github.com/stdlib-js/stdlib/commit/bd7968008065d4cd3a4567f38c940593acff7093) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bernoulli/mean` [(#17316)](https://github.com/stdlib-js/stdlib/pull/17316) _(by Razeen Shaheed)_
+-   [`79ea4da`](https://github.com/stdlib-js/stdlib/commit/79ea4da7f6cddc0a17ef879eda8bc88ffc5ac029) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bernoulli/kurtosis` [(#17315)](https://github.com/stdlib-js/stdlib/pull/17315) _(by Razeen Shaheed)_
+-   [`4cc9668`](https://github.com/stdlib-js/stdlib/commit/4cc966878ea5e935ea81df442674af9224183075) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bernoulli/pmf` [(#17319)](https://github.com/stdlib-js/stdlib/pull/17319) _(by Razeen Shaheed)_
+-   [`867b531`](https://github.com/stdlib-js/stdlib/commit/867b531b43758f12be204596f43f241eea771764) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bernoulli/quantile` [(#17320)](https://github.com/stdlib-js/stdlib/pull/17320) _(by Razeen Shaheed)_
+-   [`ef27bb6`](https://github.com/stdlib-js/stdlib/commit/ef27bb625e67f8faaa9d60a66956ec613b203423) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bernoulli/skewness` [(#17321)](https://github.com/stdlib-js/stdlib/pull/17321) _(by Razeen Shaheed)_
+-   [`1671644`](https://github.com/stdlib-js/stdlib/commit/1671644aa00da331fff771a6b19909347583a8ee) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bernoulli/variance` [(#17322)](https://github.com/stdlib-js/stdlib/pull/17322) _(by Razeen Shaheed)_
+-   [`7a4d275`](https://github.com/stdlib-js/stdlib/commit/7a4d275af433df945b70c9eb977faf752af6a2d9) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bernoulli/entropy` [(#17118)](https://github.com/stdlib-js/stdlib/pull/17118) _(by Razeen Shaheed)_
+-   [`2b77c85`](https://github.com/stdlib-js/stdlib/commit/2b77c851e9e9aee69fbe672177261cb51489179f) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bernoulli/cdf` [(#17117)](https://github.com/stdlib-js/stdlib/pull/17117) _(by Razeen Shaheed)_
+-   [`44c4f25`](https://github.com/stdlib-js/stdlib/commit/44c4f255aef7e272827a76535fe97a80b466c878) - **chore:** fix EditorConfig lint errors [(#16587)](https://github.com/stdlib-js/stdlib/pull/16587) _(by Hayabusa)_
 -   [`46654b3`](https://github.com/stdlib-js/stdlib/commit/46654b3ee14a2ded19aef7ac6b8842d0b94fd601) - **test:** migrate `stats/base/dists/bernoulli/quantile` to ULP-based assertions [(#16034)](https://github.com/stdlib-js/stdlib/pull/16034) _(by Athan Reines)_
 -   [`cc13fdd`](https://github.com/stdlib-js/stdlib/commit/cc13fdde995ccedaf6ecc5f7f02ed94872aa63a2) - **test:** migrate `stats/base/dists/bernoulli/pmf` to ULP-based assertions [(#15515)](https://github.com/stdlib-js/stdlib/pull/15515) _(by Philipp Burckhardt)_
 -   [`16d985e`](https://github.com/stdlib-js/stdlib/commit/16d985e8f1381b27d29cb7d7179c4eba64233392) - **test:** migrate `stats/base/dists/bernoulli/variance` to ULP-based assertions [(#15428)](https://github.com/stdlib-js/stdlib/pull/15428) _(by Divyanshu)_
@@ -43,14 +66,16 @@
 
 ### Contributors
 
-A total of 6 people contributed to this release. Thank you to the following contributors:
+A total of 8 people contributed to this release. Thank you to the following contributors:
 
 -   Aryan Sharma
 -   Aryan kumar
 -   Athan Reines
 -   Divyanshu
+-   Hayabusa
 -   Om-A-osc
 -   Philipp Burckhardt
+-   Razeen Shaheed
 
 </section>
 
